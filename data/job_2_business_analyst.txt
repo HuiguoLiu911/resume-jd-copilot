@@ -1,0 +1,32 @@
+(Fictional posting written for this demo)
+Company: Example Health Group
+Job Title: Business Analyst — Enterprise Operations
+Location: Minnetonka, MN (Hybrid)
+
+About the Role:
+Example Health Group is seeking a Business Analyst to support process improvement
+and operational efficiency initiatives across enterprise functions.
+
+Main Responsibilities:
+- Gather and document business requirements from stakeholders
+- Analyze operational data to identify inefficiencies and improvement opportunities
+- Develop process maps and business cases for technology solutions
+- Collaborate with IT and business teams on system implementation projects
+- Track project milestones and report status to leadership
+- Build Excel-based models for financial and operational analysis
+
+Required Qualifications:
+- Bachelor's degree in Business, Finance, Economics, or related field
+- Strong analytical skills with proficiency in Excel and SQL
+- Experience with process documentation and requirements gathering
+- Strong written and verbal communication skills
+- Ability to work in cross-functional teams
+
+Preferred Qualifications:
+- Master's degree or MBA preferred
+- Healthcare industry experience a plus
+- Experience with Agile or Scrum methodologies
+- Familiarity with data visualization tools
+
+Skills: Excel, SQL, Business Requirements, Process Mapping, Data Analysis,
+Project Management, Stakeholder Communication, Financial Modeling

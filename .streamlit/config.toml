@@ -1,0 +1,13 @@
+# Streamlit theme for Résumé–JD Match & Tailoring Copilot
+[theme]
+primaryColor = "#4F46E5"            # indigo accent (buttons, focus)
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F8FAFC" # slate-50 surfaces / sidebar
+textColor = "#0F172A"               # slate-900
+font = "sans serif"
+
+[server]
+runOnSave = true
+
+[browser]
+gatherUsageStats = false

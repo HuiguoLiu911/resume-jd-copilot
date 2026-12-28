@@ -1,0 +1,33 @@
+(Fictional posting written for this demo)
+Company: Example Services Inc.
+Job Title: BI Analyst — Customer Analytics
+Location: Richfield, MN (Hybrid)
+
+About the Role:
+Best Buy's Customer Analytics team is hiring a BI Analyst to build and maintain
+business intelligence solutions supporting customer experience and loyalty strategy.
+
+Main Responsibilities:
+- Design, develop, and maintain BI dashboards and automated reports
+- Translate business questions into analytical frameworks and data models
+- Work with data engineering teams to define data requirements and pipelines
+- Monitor KPIs and alert stakeholders to significant changes or anomalies
+- Conduct customer segmentation and cohort analyses
+- Support A/B test design and results interpretation
+
+Required Qualifications:
+- Bachelor's degree in Analytics, Computer Science, Statistics, or related field
+- 2+ years experience in BI development or data analytics
+- Advanced SQL and data modeling skills
+- Experience building dashboards in Tableau, Power BI, or Looker
+- Familiarity with cloud data warehouses (Snowflake, BigQuery, Redshift)
+- Strong problem-solving and communication skills
+
+Preferred Qualifications:
+- Master's degree in Analytics or Data Science
+- Experience with Python for data manipulation
+- Retail or e-commerce industry experience
+- Experience with dbt or similar data transformation tools
+
+Skills: SQL, Tableau, Power BI, Python, Snowflake, Data Modeling,
+Customer Analytics, KPI Monitoring, Cohort Analysis, Dashboard Development

@@ -1,0 +1,56 @@
+# --- secrets ---
+.env
+.env.local
+.env.*.local
+.streamlit/secrets.toml
+
+# --- runtime artifacts (personal job-search records; app writes these at runtime) ---
+outputs/*.csv
+outputs/application_tracker.csv
+outputs/feedback_log.csv
+.faiss_cache/
+*.faiss
+*.pkl
+*.npy
+*.db
+*.sqlite
+*.log
+
+# --- data policy: only the four tiny public sample txt files are tracked ---
+data/*
+!data/README.md
+!data/resume_sample.txt
+!data/job_1_data_analyst.txt
+!data/job_2_business_analyst.txt
+!data/job_3_bi_analyst.txt
+output/
+deliverables/large/
+
+# --- python / tooling ---
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+
+# --- large media / archives (>50 MB rule) ---
+*.zip
+*.rar
+*.7z
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.parquet
+*.xlsx
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

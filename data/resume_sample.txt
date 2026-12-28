@@ -1,0 +1,27 @@
+JORDAN EXAMPLE (fictional sample resume, invented for this demo)
+
+EDUCATION
+MS Business Analytics, Example State University, expected May 2026
+BS Economics, Example State University
+
+TECHNICAL SKILLS
+Python (pandas, scikit-learn, matplotlib), SQL, R, Tableau, Power BI, Excel,
+Data Cleaning, Dashboard Development, Statistical Modeling
+
+PROJECTS
+Community Gym Member Engagement
+Cleaned 20,000 fictional membership records in SQL and Python. Built monthly
+engagement tables, compared visit patterns across member groups, and delivered a
+Tableau dashboard to a mock client.
+
+City Bus Punctuality Study
+Analyzed 5,000 simulated bus trips in pandas. Flagged routes with missing location
+data and presented three recommendations in PowerPoint.
+
+Public Housing Price Model
+Built regression and tree-based models on a public housing dataset and compared
+them with cross-validation.
+
+EXPERIENCE
+Analytics Intern, Example Retail Co.
+Automated a weekly Excel sales report and documented metric definitions.
